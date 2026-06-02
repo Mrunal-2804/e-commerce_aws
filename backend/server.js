@@ -49,9 +49,9 @@ if (process.env.NODE_ENV === "production") {
 
 const startServer = async () => {
 	await connectDB();
-	await seedDatabase();
-	app.listen(PORT, () => {
-		console.log("Server is running on http://localhost:" + PORT);
+	//await seedDatabase();
+	app.listen(PORT , "0.0.0.0", ()  => {
+		console.log("Server is running on http://0.0.0.0:" + PORT);
 	});
 };
 
