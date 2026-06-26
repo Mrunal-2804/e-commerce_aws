@@ -2,8 +2,6 @@
 
 ![Demo App](/frontend/public/screenshot-for-readme.png)
 
-[Video Tutorial on Youtube](https://youtu.be/sX57TLIPNx8)
-
 About This Course:
 
 -   🚀 Project Setup
@@ -21,9 +19,6 @@ About This Course:
 -   📊 Sales Analytics
 -   🎨 Design with Tailwind
 -   🛒 Cart & Checkout Process
--   🔒 Security
--   🛡️ Data Protection
--   🚀Caching with Redis
 -   ⌛ And a lot more...
 
 ### Setup .env file
